@@ -1,0 +1,131 @@
+/* DevShuora Digital Khata: polish layer. Loads after style.css.
+   Tightens spacing, unifies section headings, fixes icon/label bugs. */
+:root{--sec-y:72px;--head-gap:40px;--ink-2:#102a43;--accent:#0891b2;--soft:#64748b}
+body{font-size:16px}
+.wrap{max-width:1160px}
+
+/* 1. One rhythm for every section */
+body section.section,body .why-premium{padding-block:var(--sec-y)}
+body .contact-premium{padding:var(--sec-y) 0 24px}
+body .hero-premium{padding:28px 0 48px}
+body .hero-premium-container{min-height:0}
+body .trust-premium{padding:16px 0}
+body .hero-premium-bottom{min-height:0;height:0;padding:0}
+
+/* 2. Section headings: same size, spacing and measure everywhere */
+body :is(.why-intro,.features-intro,.fd-heading,.how-heading,.who-heading,.security-heading,.faq-heading,.fd-extra-heading){
+  max-width:720px;margin:0 auto var(--head-gap);text-align:center}
+body :is(.why-intro,.features-intro,.fd-heading,.how-heading,.who-heading,.security-heading,.faq-heading) h2,
+body .fd-extra-heading h2{
+  margin:14px auto 12px;font-size:clamp(30px,4.2vw,44px);line-height:1.12;letter-spacing:-.025em;font-weight:800;color:var(--ink-2)}
+body :is(.why-intro,.features-intro,.fd-heading,.how-heading,.who-heading,.security-heading,.faq-heading)>p{
+  max-width:600px;margin:0 auto;font-size:17px;line-height:1.65;color:var(--soft)}
+body .fd-extra-heading{margin-top:64px}
+body .fd-extra-heading h2{font-size:clamp(24px,3vw,32px)}
+
+/* 3. Why section: fix label + stray black check */
+body .why-columns{align-items:center}
+body .why-new-label span:not(.why-recommended),body .why-old-label span{
+  display:block;font-size:11px;font-weight:700;letter-spacing:.08em;color:var(--soft);text-transform:uppercase}
+body .why-new-label span:not(.why-recommended){color:var(--accent)}
+body .why-column-label h3{font-size:20px;font-weight:800;color:var(--ink-2);margin-top:2px}
+body .why-success{width:18px;height:18px;flex:0 0 18px;fill:none;stroke:currentColor}
+body .why-point{padding:0;margin-bottom:12px}
+body .why-old,body .why-new{padding:16px 20px;min-height:0;align-items:flex-start}
+body .why-point h4{margin:0 0 4px;font-size:16px;font-weight:700;color:var(--ink-2)}
+body .why-point p{font-size:14px;line-height:1.55;color:var(--soft)}
+body .why-footer{margin-top:28px;padding:22px 26px}
+body .why-footer p{font-size:15px;color:var(--soft);margin-top:4px}
+
+/* 4. Features: tighter cards and categories */
+body .feature-category{margin-bottom:44px}
+body .feature-showcase-card{min-height:0;padding:22px}
+body .feature-showcase-card h4{font-size:17px;margin:14px 0 6px}
+body .feature-showcase-card p{font-size:14.5px;line-height:1.55;color:var(--soft)}
+body .features-closing-strip p,body .features-closing p{font-size:15px;color:var(--soft)}
+
+/* 5. Feature details */
+body .fd-list{display:grid;gap:56px}
+body .fd-row{gap:48px;align-items:center}
+body .fd-image{min-height:0}
+body .fd-content h3{font-size:clamp(24px,2.8vw,32px);line-height:1.15;margin:10px 0 10px}
+body .fd-content>p{font-size:17px;color:var(--soft);margin-bottom:16px}
+body .fd-points{display:grid;gap:10px;margin:0}
+body .fd-points li{font-size:15px;line-height:1.5;color:#334155;display:flex;gap:10px;align-items:flex-start}
+body .fd-points li .ico{width:18px;height:18px;margin-top:2px;color:#10b981;stroke-width:2.6}
+body .fd-extra-grid{gap:20px}
+body .fd-extra-card{min-height:0;padding:28px}
+body .fd-extra-card>p{min-height:0;font-size:15.5px;color:var(--soft);margin:8px 0 14px}
+
+/* 6. How, Who, Security, FAQ */
+body .how-showcase-image,body .how-showcase-bottom{min-height:0}
+body .how-showcase-bottom span{min-height:0;font-size:14px;color:var(--soft)}
+body .how-step{padding-block:20px}
+body .how-step-content p{font-size:15.5px;color:var(--soft)}
+body .who-grid{gap:18px}
+body .who-card{min-height:0;padding:22px}
+body .who-card p{font-size:14.5px;line-height:1.55;color:var(--soft);margin:6px 0 14px}
+body .who-bottom{margin-top:28px}
+body .who-bottom p{font-size:14.5px;color:var(--soft)}
+body .security-heading{margin-bottom:var(--head-gap)}
+body .security-item p,body .security-roles-heading p{font-size:14.5px;color:var(--soft)}
+body .faq-contact-description{font-size:15px;color:var(--soft);line-height:1.6}
+body .faq-answer p{font-size:15.5px;line-height:1.7;color:#475569}
+
+/* 7. Contact + footer */
+body .contact-description{font-size:18px;line-height:1.6;max-width:480px}
+body .contact-info-heading p{font-size:15px;color:var(--soft);margin-top:6px}
+body .foot-contact-intro{font-size:14.5px;line-height:1.6;opacity:.8;margin-bottom:14px}
+body .contact-info-footer span:last-child,body .faq-contact-bottom span:last-child{font-size:13px}
+
+/* 8. Phones */
+@media (max-width:760px){
+  :root{--sec-y:52px;--head-gap:28px}
+  body .fd-list{gap:40px}
+  body .fd-row{gap:22px}
+  body .fd-extra-heading{margin-top:44px}
+  body :is(.why-intro,.features-intro,.fd-heading,.how-heading,.who-heading,.security-heading,.faq-heading)>p{font-size:16px}
+}
+@media (prefers-reduced-motion:reduce){*{scroll-behavior:auto!important}}
+body .why-point{align-items:stretch}
+body .why-comparison-list{padding-inline:20px}
+body .why-columns{padding-inline:20px}
+body .why-footer{margin-top:20px}
+@media (max-width:760px){body .why-comparison-list,body .why-columns{padding-inline:10px}body .why-column-label h3{font-size:16px}}
+
+/* ===== FAQ ===== */
+body .faq-heading h2 span{color:var(--accent)}
+body .faq-layout{align-items:start;gap:32px}
+body .faq-topline,body .faq-number{display:none}
+body .faq-list{gap:12px}
+body .faq-item{border-radius:16px;border-color:#e2e8f0;box-shadow:0 1px 2px rgba(15,35,65,.04)}
+body .faq-item[open]{border-color:#67c6d9;box-shadow:0 12px 32px -16px rgba(8,145,178,.35)}
+body .faq-item summary{grid-template-columns:minmax(0,1fr) 36px;gap:16px;min-height:0;padding:20px 22px}
+body .faq-question{font-size:16.5px;font-weight:650;line-height:1.4;color:var(--ink-2)}
+body .faq-item:hover .faq-question{color:var(--accent)}
+body .faq-item[open] .faq-question{color:var(--ink-2)}
+body .faq-answer{padding:0 62px 22px 22px;animation:none}
+body .faq-answer p{font-size:15.5px;line-height:1.7;color:#475569}
+body .faq-answer a{color:var(--accent);font-weight:600}
+
+/* plus / minus drawn in CSS: no icon file needed */
+body .faq-toggle,body .faq-item[open] .faq-toggle{position:relative;width:36px;height:36px;transform:none;
+  border:1px solid #d5e3ec;background:#f1f7fa;color:var(--accent)}
+body .faq-toggle::before,body .faq-toggle::after{content:"";position:absolute;left:50%;top:50%;width:14px;height:2px;
+  margin:-1px 0 0 -7px;border-radius:2px;background:currentColor;transition:transform .25s ease,opacity .2s ease}
+body .faq-toggle::after{transform:rotate(90deg)}
+body .faq-item[open] .faq-toggle{background:var(--accent);border-color:var(--accent);color:#fff}
+body .faq-item[open] .faq-toggle::after{transform:rotate(0);opacity:0}
+body .faq-toggle .ico{display:none}
+
+/* support card */
+body .faq-contact{position:sticky;top:100px}
+body .faq-contact-description{color:rgba(255,255,255,.74)}
+body .faq-contact h3{font-size:26px;line-height:1.2}
+body .faq-contact-bottom span:last-child{color:rgba(255,255,255,.7)}
+@media (max-width:1000px){body .faq-contact{position:static}}
+@media (max-width:760px){
+  body .faq-item summary{padding:16px 16px}
+  body .faq-question{font-size:15.5px}
+  body .faq-answer{padding:0 16px 18px}
+}
