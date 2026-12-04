@@ -47,3 +47,40 @@ if (burger && menu) {
     if (window.innerWidth > 760) setMenu(false);
   });
 }})();
+
+
+
+
+/* =========================================
+   DIGITAL KHATA LOADER
+========================================= */
+
+(function () {
+  const loader = document.getElementById("khataLoader");
+
+  if (!loader) return;
+
+  const startTime = Date.now();
+  const minimumDisplayTime = 1600;
+
+  function hideLoader() {
+    const elapsed = Date.now() - startTime;
+    const remaining = Math.max(0, minimumDisplayTime - elapsed);
+
+    setTimeout(function () {
+      loader.classList.add("loader-hidden");
+
+      setTimeout(function () {
+        loader.remove();
+      }, 550);
+
+    }, remaining);
+  }
+
+  if (document.readyState === "complete") {
+    hideLoader();
+  } else {
+    window.addEventListener("load", hideLoader, { once: true });
+  }
+})();
+

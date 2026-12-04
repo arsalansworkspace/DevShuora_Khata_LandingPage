@@ -6635,3 +6635,377 @@ iframe {
     transition: none;
   }
 }
+
+
+
+/* =========================================
+   DIGITAL KHATA LOADING SCREEN
+========================================= */
+
+.khata-loader {
+  position: fixed;
+  inset: 0;
+  z-index: 99999;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  min-height: 100vh;
+  min-height: 100dvh;
+  padding: 30px 16px;
+  overflow: hidden;
+  background: #ffffff;
+
+  opacity: 1;
+  visibility: visible;
+  transition: opacity 0.5s ease, visibility 0.5s ease;
+}
+
+.khata-loader.loader-hidden {
+  opacity: 0;
+  visibility: hidden;
+  pointer-events: none;
+}
+
+.khata-loader-content {
+  width: 100%;
+  max-width: 560px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+}
+
+/* Brand */
+
+.khata-loader-brand {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  margin-bottom: 28px;
+  animation: khataFadeUp 0.7s ease both;
+}
+
+.khata-loader-brand img {
+  width: 57px;
+  height: 57px;
+  object-fit: contain;
+}
+
+.khata-loader-brand-text {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  line-height: 1.1;
+}
+
+.khata-loader-brand-text strong {
+  color: #102d65;
+  font-size: 25px;
+  font-weight: 800;
+  letter-spacing: -1px;
+}
+
+.khata-loader-brand-text strong span {
+  color: #079db5;
+}
+
+.khata-loader-brand-text small {
+  margin-top: 5px;
+  color: #64748b;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 3px;
+}
+
+/* Heading */
+
+.khata-loader-heading {
+  animation: khataFadeUp 0.8s ease both;
+}
+
+.khata-loader-heading h2 {
+  margin: 0;
+  color: #15336b;
+  font-size: 23px;
+  font-weight: 800;
+  letter-spacing: -0.5px;
+}
+
+.khata-loader-heading p {
+  margin: 10px 0 0;
+  color: #8290a3;
+  font-size: 13px;
+  font-weight: 500;
+}
+
+/* Feature scene */
+
+.khata-loader-scene {
+  position: relative;
+  width: 360px;
+  height: 250px;
+  margin: 25px auto 5px;
+  animation: khataFadeUp 0.9s ease both;
+}
+
+/* Center icon */
+
+.khata-loader-center {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  z-index: 2;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 76px;
+  height: 76px;
+  border: 7px solid #edf6fc;
+  border-radius: 25px;
+  background: #14356f;
+  color: white;
+  box-shadow: 0 12px 30px rgba(20, 53, 111, 0.12);
+  transform: translate(-50%, -50%);
+  animation: khataPulse 2s ease-in-out infinite;
+}
+
+.khata-loader-center svg {
+  width: 29px;
+  height: 29px;
+}
+
+/* Connecting lines */
+
+.khata-loader-lines {
+  position: absolute;
+  inset: 0;
+}
+
+.khata-loader-lines::before,
+.khata-loader-lines::after {
+  content: "";
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  width: 190px;
+  height: 2px;
+  background: linear-gradient(90deg, transparent, #63b6d2, transparent);
+  transform: translate(-50%, -50%) rotate(35deg);
+}
+
+.khata-loader-lines::after {
+  transform: translate(-50%, -50%) rotate(-35deg);
+}
+
+/* Feature cards */
+
+.khata-loader-card {
+  position: absolute;
+  z-index: 3;
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  min-height: 47px;
+  padding: 9px 13px;
+  border: 1px solid #e3eaf0;
+  border-radius: 13px;
+  background: rgba(255, 255, 255, 0.97);
+  color: #173666;
+  font-size: 11px;
+  font-weight: 700;
+  white-space: nowrap;
+  box-shadow: 0 7px 22px rgba(22, 48, 85, 0.045);
+  animation: khataFloat 3s ease-in-out infinite;
+}
+
+.loader-card-icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #173c79;
+}
+
+.loader-card-icon svg {
+  width: 21px;
+  height: 21px;
+}
+
+/* Card positions */
+
+.card-customers {
+  top: 12px;
+  left: 8px;
+  animation-delay: 0s;
+}
+
+.card-sales {
+  top: 12px;
+  right: 8px;
+  animation-delay: 0.4s;
+}
+
+.card-stock {
+  bottom: 12px;
+  left: 8px;
+  animation-delay: 0.8s;
+}
+
+.card-cashbook {
+  right: 8px;
+  bottom: 12px;
+  animation-delay: 1.2s;
+}
+
+/* Progress bar */
+
+.khata-loader-progress {
+  position: relative;
+  width: 180px;
+  height: 4px;
+  margin-top: 12px;
+  overflow: hidden;
+  border-radius: 20px;
+  background: #e9f0f5;
+}
+
+.khata-loader-progress span {
+  display: block;
+  width: 40%;
+  height: 100%;
+  border-radius: inherit;
+  background: linear-gradient(90deg, #079db5, #0875c5, #153c85);
+  animation: khataLoading 1.6s ease-in-out infinite;
+}
+
+/* Footer */
+
+.khata-loader-footer {
+  margin-top: 17px;
+  color: #9aa8ba;
+  font-size: 9px;
+  font-weight: 800;
+  letter-spacing: 2px;
+}
+
+/* Animations */
+
+@keyframes khataFadeUp {
+  from {
+    opacity: 0;
+    transform: translateY(15px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes khataPulse {
+  0%, 100% {
+    box-shadow: 0 12px 30px rgba(20, 53, 111, 0.12);
+  }
+  50% {
+    box-shadow: 0 12px 38px rgba(7, 157, 181, 0.24);
+  }
+}
+
+@keyframes khataFloat {
+  0%, 100% {
+    translate: 0 0;
+  }
+  50% {
+    translate: 0 -5px;
+  }
+}
+
+@keyframes khataLoading {
+  0% {
+    transform: translateX(-110%);
+  }
+  100% {
+    transform: translateX(270%);
+  }
+}
+
+/* Mobile */
+
+@media (max-width: 480px) {
+  .khata-loader-content {
+    max-width: 100%;
+  }
+
+  .khata-loader-brand {
+    margin-bottom: 23px;
+  }
+
+  .khata-loader-brand img {
+    width: 49px;
+    height: 49px;
+  }
+
+  .khata-loader-brand-text strong {
+    font-size: 22px;
+  }
+
+  .khata-loader-heading h2 {
+    font-size: 20px;
+  }
+
+  .khata-loader-heading p {
+    font-size: 12px;
+  }
+
+  .khata-loader-scene {
+    width: min(100%, 340px);
+    height: 230px;
+    margin-top: 23px;
+  }
+
+  .khata-loader-card {
+    min-height: 43px;
+    padding: 8px 10px;
+    gap: 7px;
+    font-size: 10px;
+  }
+
+  .loader-card-icon svg {
+    width: 18px;
+    height: 18px;
+  }
+
+  .khata-loader-center {
+    width: 68px;
+    height: 68px;
+  }
+
+  .khata-loader-lines::before,
+  .khata-loader-lines::after {
+    width: 160px;
+  }
+}
+
+@media (max-width: 350px) {
+  .khata-loader-scene {
+    transform: scale(0.9);
+    transform-origin: center center;
+    margin-top: 10px;
+    margin-bottom: -10px;
+  }
+
+  .khata-loader-heading h2 {
+    font-size: 18px;
+  }
+}
+
+/* Accessibility */
+
+@media (prefers-reduced-motion: reduce) {
+  .khata-loader *,
+  .khata-loader *::before,
+  .khata-loader *::after {
+    animation: none !important;
+    transition: none !important;
+  }
+}
