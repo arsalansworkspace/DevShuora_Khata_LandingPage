@@ -73,7 +73,6 @@
 <a class="skip" href="#main">Skip to content</a>
 
 
-
 <header class="site-header" id="top">
   <div class="wrap nav">
 
@@ -87,40 +86,70 @@
       >
       <span class="brand-text">
         <b>Dev<span>Shuora</span></b>
-        <small>Digital Khata</small>
+        <small data-i18n="brand">Digital Khata</small>
       </span>
     </a>
 
     <!-- NAVIGATION -->
     <nav class="menu" id="menu" aria-label="Main navigation">
-      <a href="#features">Features</a>
-      <a href="#how">How it works</a>
-      <a href="#faq">FAQ</a>
-      <a href="#contact">Contact</a>
 
-      <a class="signin mobile-signin" href="https://khata.devshuora.org/public/login" data-signin hidden>
-        Sign in
-      </a>
-    </nav>
+      <a href="#features" data-i18n="features">Features</a>
+      <a href="#how" data-i18n="how">How it works</a>
+      <a href="#faq" data-i18n="faq">FAQ</a>
+      <a href="#contact" data-i18n="contact">Contact</a>
 
-    <!-- ACTIONS -->
-    <div class="nav-cta">
       <a
-        class="signin desktop-signin"
-        href="#"
+        class="signin mobile-signin"
+        href="https://khata.devshuora.org/public/login"
         data-signin
+        data-i18n="signin"
         hidden
       >
         Sign in
       </a>
 
+    </nav>
+
+    <!-- ACTIONS -->
+    <div class="nav-cta">
+
+      <!-- LANGUAGE SELECTOR -->
+      <div class="language-switcher">
+        <svg class="ico language-icon" aria-hidden="true">
+          <use href="#i-globe"/>
+        </svg>
+
+        <select
+          id="languageSelect"
+          class="language-select"
+          aria-label="Select language"
+        >
+          <option value="sd" selected>سنڌي</option>
+          <option value="ur">اردو</option>
+          <option value="en">English</option>
+        </select>
+      </div>
+
+      <!-- DESKTOP SIGN IN -->
+      <a
+        class="signin desktop-signin"
+        href="https://khata.devshuora.org/public/login"
+        data-signin
+        data-i18n="signin"
+        hidden
+      >
+        Sign in
+      </a>
+
+      <!-- DEMO BUTTON -->
       <a
         class="btn btn-sm nav-demo"
         href="https://wa.me/923060317142?text=Assalam%20o%20Alaikum%2C%20I%20want%20a%20demo%20of%20Devshuora%20Digital%20Khata."
         target="_blank"
         rel="noopener"
       >
-        <span>Book a free demo</span>
+        <span data-i18n="demo">Book a free demo</span>
+
         <svg class="ico nav-arrow" aria-hidden="true">
           <use href="#i-arrow"/>
         </svg>
@@ -138,6 +167,7 @@
           <use href="#i-menu"/>
         </svg>
       </button>
+
     </div>
 
   </div>
@@ -148,9 +178,8 @@
 <main id="main">
 
 
-
 <!-- =========================================
-     HERO SECTION - PREMIUM VERSION
+     HERO SECTION - MULTILINGUAL
 ========================================= -->
 
 <section class="hero hero-premium" id="home">
@@ -170,21 +199,27 @@
       <!-- Eyebrow -->
       <div class="hero-premium-eyebrow">
         <span class="hero-eyebrow-dot"></span>
-        <span>DEVSHUORA DIGITAL KHATA</span>
+        <span data-i18n="hero_brand">DEVSHUORA DIGITAL KHATA</span>
         <span class="hero-eyebrow-divider"></span>
-        <span class="hero-eyebrow-tag">Made for businesses</span>
+        <span class="hero-eyebrow-tag" data-i18n="hero_tag">
+          Made for businesses
+        </span>
       </div>
 
       <!-- Heading -->
       <h1 class="hero-premium-heading">
-        Your business.
-        <span class="hero-heading-accent">Your accounts.</span>
-        <span class="hero-heading-gradient">All in one place.</span>
+        <span data-i18n="hero_heading_1">توهان جو ڪاروبار.</span>
+        <span class="hero-heading-accent" data-i18n="hero_heading_2">
+          توهان جا حساب.
+        </span>
+        <span class="hero-heading-gradient" data-i18n="hero_heading_3">
+          سڀ ڪجهه هڪ ئي جاءِ تي.
+        </span>
       </h1>
 
       <!-- Description -->
-      <p class="hero-premium-description">
-        Udhaar, sales, stock and expenses in one simple khata.
+      <p class="hero-premium-description" data-i18n="hero_description">
+        اوڌر، وڪرو، اسٽاڪ ۽ خرچن جو مڪمل حساب، هڪ آسان ڊجيٽل کاتي ۾.
       </p>
 
       <!-- CTA -->
@@ -192,7 +227,7 @@
 
         <a
           class="hero-premium-primary"
-            href="https://wa.me/923060317142?text=Assalam%20o%20Alaikum%2C%20I%20want%20a%20demo%20of%20Devshuora%20Digital%20Khata."
+          href="https://wa.me/923060317142?text=Assalam%20o%20Alaikum%2C%20I%20want%20a%20demo%20of%20Devshuora%20Digital%20Khata."
           target="_blank"
           rel="noopener"
         >
@@ -202,7 +237,7 @@
             </svg>
           </span>
 
-          <span>Book your free demo</span>
+          <span data-i18n="hero_demo">مفت ڊيمو حاصل ڪريو</span>
 
           <svg class="ico hero-cta-arrow" aria-hidden="true">
             <use href="#i-arrow"/>
@@ -210,7 +245,7 @@
         </a>
 
         <a class="hero-premium-secondary" href="#features">
-          Discover features
+          <span data-i18n="hero_discover">خاصيتون ڏسو</span>
           <svg class="ico" aria-hidden="true">
             <use href="#i-arrow"/>
           </svg>
@@ -225,7 +260,7 @@
           <svg class="ico" aria-hidden="true">
             <use href="#i-check"/>
           </svg>
-          <span>14-day free trial</span>
+          <span data-i18n="hero_trial">14 ڏينهن جو مفت ٽرائل</span>
         </div>
 
         <span class="hero-benefit-separator"></span>
@@ -234,7 +269,7 @@
           <svg class="ico" aria-hidden="true">
             <use href="#i-mobile"/>
           </svg>
-          <span>Any device</span>
+          <span data-i18n="hero_device">ڪنهن به ڊوائيس تي</span>
         </div>
 
         <span class="hero-benefit-separator"></span>
@@ -243,7 +278,7 @@
           <svg class="ico" aria-hidden="true">
             <use href="#i-offline"/>
           </svg>
-          <span>Offline access</span>
+          <span data-i18n="hero_offline">آف لائن استعمال</span>
         </div>
 
       </div>
@@ -274,7 +309,7 @@
                 <use href="#i-lock"/>
               </svg>
             </span>
-            Digital Khata
+            <span data-i18n="hero_browser_title">ڊجيٽل کاتو</span>
           </div>
 
           <div class="hero-browser-right">
@@ -291,7 +326,7 @@
             src="assets/img/hero.jpg"
             width="1800"
             height="1057"
-            alt="Devshuora Digital Khata interface displayed on laptop and mobile"
+            alt="DevShuora Digital Khata interface displayed on laptop and mobile"
           >
         </picture>
 
@@ -307,8 +342,8 @@
         </div>
 
         <div class="hero-float-text">
-          <strong>Digital Khata</strong>
-          <span>Customer accounts</span>
+          <strong data-i18n="hero_ledger">ڊجيٽل کاتو</strong>
+          <span data-i18n="hero_customer_accounts">گراهڪن جا حساب</span>
         </div>
 
         <span class="hero-float-status">
@@ -329,8 +364,8 @@
         </div>
 
         <div class="hero-float-text">
-          <strong>Stock management</strong>
-          <span>Products & inventory</span>
+          <strong data-i18n="hero_stock">اسٽاڪ جو انتظام</strong>
+          <span data-i18n="hero_products">شيون ۽ انوينٽري</span>
         </div>
 
       </div>
@@ -350,7 +385,6 @@
 </section>
 
 
-
 <!-- =========================================
      DIGITAL KHATA TRUST STRIP
 ========================================= -->
@@ -358,75 +392,61 @@
 <section class="trust trust-premium" aria-label="Digital Khata highlights">
 
   <div class="wrap">
-
     <ul class="trust-list">
 
       <!-- Languages -->
       <li class="trust-item">
         <span class="trust-icon">
-          <svg class="ico" aria-hidden="true">
-            <use href="#i-globe"/>
-          </svg>
+          <svg class="ico" aria-hidden="true"><use href="#i-globe"/></svg>
         </span>
-
         <span class="trust-text">
-          <strong>Made for Everyone</strong>
-          <small>4 languages</small>
+          <strong data-i18n="trust_everyone">سڀني لاءِ آسان</strong>
+          <small data-i18n="trust_languages">گهڻيون ٻوليون</small>
         </span>
       </li>
 
       <!-- Reminders -->
       <li class="trust-item">
         <span class="trust-icon">
-          <svg class="ico" aria-hidden="true">
-            <use href="#i-chat"/>
-          </svg>
+          <svg class="ico" aria-hidden="true"><use href="#i-chat"/></svg>
         </span>
-
         <span class="trust-text">
-          <strong>Easy Reminders</strong>
-          <small>WhatsApp &amp; SMS</small>
+          <strong data-i18n="trust_reminders">آسان ياد ڏيارڻ</strong>
+          <small data-i18n="trust_channels">WhatsApp ۽ SMS</small>
         </span>
       </li>
 
       <!-- Offline -->
       <li class="trust-item">
         <span class="trust-icon">
-          <svg class="ico" aria-hidden="true">
-            <use href="#i-offline"/>
-          </svg>
+          <svg class="ico" aria-hidden="true"><use href="#i-offline"/></svg>
         </span>
-
         <span class="trust-text">
-          <strong>Works Offline</strong>
-          <small>Auto sync</small>
+          <strong data-i18n="trust_offline">آف لائن ڪم ڪري ٿو</strong>
+          <small data-i18n="trust_sync">پاڻمرادو هم وقت سازي</small>
         </span>
       </li>
 
       <!-- Privacy -->
       <li class="trust-item">
         <span class="trust-icon">
-          <svg class="ico" aria-hidden="true">
-            <use href="#i-lock"/>
-          </svg>
+          <svg class="ico" aria-hidden="true"><use href="#i-lock"/></svg>
         </span>
-
         <span class="trust-text">
-          <strong>Owner Control</strong>
-          <small>Private records</small>
+          <strong data-i18n="trust_control">مالڪ جو اختيار</strong>
+          <small data-i18n="trust_private">خانگي رڪارڊ</small>
         </span>
       </li>
 
     </ul>
-
   </div>
 </section>
 
 
-
 <!-- =========================================
-     WHY DIGITAL KHATA — PREMIUM SECTION
+     WHY DIGITAL KHATA
 ========================================= -->
+
 <section class="section alt why-premium" id="why">
   <div class="wrap">
 
@@ -435,17 +455,17 @@
 
       <span class="why-eyebrow">
         <span class="why-eyebrow-dot"></span>
-        WHY DIGITAL KHATA
+        <span data-i18n="why_eyebrow">ڊجيٽل کاتو ڇو؟</span>
       </span>
 
       <h2>
-        Your shop deserves
-        <span>a smarter way</span>
-        to manage business.
+        <span data-i18n="why_heading_1">توهان جي دڪان لاءِ</span>
+        <span data-i18n="why_heading_2">وڌيڪ بهتر طريقو</span>
+        <span data-i18n="why_heading_3">ڪاروبار سنڀالڻ جو.</span>
       </h2>
 
-      <p>
-        One simple system for your shop.
+      <p data-i18n="why_intro">
+        توهان جي دڪان لاءِ هڪ آسان نظام.
       </p>
 
     </div>
@@ -463,8 +483,8 @@
           </div>
 
           <div>
-            <span>THE TRADITIONAL WAY</span>
-            <h3>Paper Register</h3>
+            <span data-i18n="why_traditional">روايتي طريقو</span>
+            <h3 data-i18n="why_paper">ڪاغذي رجسٽر</h3>
           </div>
         </div>
 
@@ -478,11 +498,11 @@
           </div>
 
           <div>
-            <span>THE SMARTER WAY</span>
-            <h3>Digital Khata</h3>
+            <span data-i18n="why_smarter">وڌيڪ هوشيار طريقو</span>
+            <h3 data-i18n="why_digital">ڊجيٽل کاتو</h3>
           </div>
 
-          <span class="why-recommended">SMART CHOICE</span>
+          <span class="why-recommended" data-i18n="why_choice">بهترين چونڊ</span>
         </div>
 
       </div>
@@ -496,26 +516,22 @@
           <div class="why-old">
             <span class="why-point-number">01</span>
             <div>
-              <span class="why-mobile-tag">PAPER REGISTER</span>
-              <h4>Unclear customer balances</h4>
-              <p>Pages get lost, ink fades, and nobody is sure who owes what.</p>
+              <span class="why-mobile-tag" data-i18n="why_paper">ڪاغذي رجسٽر</span>
+              <h4 data-i18n="why_old_1_title">گراهڪن جي بقايا رقم جو صحيح حساب نه هجڻ</h4>
+              <p data-i18n="why_old_1_desc">صفحا گم ٿي وڃن ٿا، مس مٽجي وڃي ٿي ۽ ڪنهن کي خبر نٿي پوي ته ڪنهن کي ڪيترو ڏيڻ باقي آهي.</p>
             </div>
           </div>
 
-          <div class="why-connector">
-            <span></span>
-          </div>
+          <div class="why-connector"><span></span></div>
 
           <div class="why-new">
             <div class="why-solution-icon">
               <svg class="ico"><use href="#i-book"/></svg>
             </div>
             <div>
-              <span class="why-mobile-tag">DIGITAL KHATA</span>
-              <h4>Every balance accounted for</h4>
-              <p>
-                A running balance for every customer, with a statement you can share.
-              </p>
+              <span class="why-mobile-tag" data-i18n="why_digital">ڊجيٽل کاتو</span>
+              <h4 data-i18n="why_new_1_title">هر بقايا رقم جو مڪمل حساب</h4>
+              <p data-i18n="why_new_1_desc">هر گراهڪ جو هلندڙ حساب رکو ۽ تفصيل آسانيءَ سان شيئر ڪريو.</p>
             </div>
             <svg class="ico why-success"><use href="#i-check"/></svg>
           </div>
@@ -527,26 +543,22 @@
           <div class="why-old">
             <span class="why-point-number">02</span>
             <div>
-              <span class="why-mobile-tag">PAPER REGISTER</span>
-              <h4>Delayed customer payments</h4>
-              <p>Chasing people by phone or in person takes time and feels awkward.</p>
+              <span class="why-mobile-tag" data-i18n="why_paper">ڪاغذي رجسٽر</span>
+              <h4 data-i18n="why_old_2_title">گراهڪن کان رقم ملڻ ۾ دير</h4>
+              <p data-i18n="why_old_2_desc">فون ڪري يا پاڻ وڃي پئسا گهرڻ ۾ وقت لڳي ٿو ۽ ڏکيائي به ٿئي ٿي.</p>
             </div>
           </div>
 
-          <div class="why-connector">
-            <span></span>
-          </div>
+          <div class="why-connector"><span></span></div>
 
           <div class="why-new">
             <div class="why-solution-icon">
               <svg class="ico"><use href="#i-chat"/></svg>
             </div>
             <div>
-              <span class="why-mobile-tag">DIGITAL KHATA</span>
-              <h4>Reminders in one tap</h4>
-              <p>
-                Send the exact balance by WhatsApp or SMS.
-              </p>
+              <span class="why-mobile-tag" data-i18n="why_digital">ڊجيٽل کاتو</span>
+              <h4 data-i18n="why_new_2_title">هڪ ڪلڪ ۾ ياد ڏيارڻ</h4>
+              <p data-i18n="why_new_2_desc">WhatsApp يا SMS ذريعي صحيح بقايا رقم موڪليو.</p>
             </div>
             <svg class="ico why-success"><use href="#i-check"/></svg>
           </div>
@@ -558,26 +570,22 @@
           <div class="why-old">
             <span class="why-point-number">03</span>
             <div>
-              <span class="why-mobile-tag">PAPER REGISTER</span>
-              <h4>Confusing daily cash records</h4>
-              <p>Cash in the drawer rarely matches what was written down.</p>
+              <span class="why-mobile-tag" data-i18n="why_paper">ڪاغذي رجسٽر</span>
+              <h4 data-i18n="why_old_3_title">روزاني نقد رقم جو اڻپورو حساب</h4>
+              <p data-i18n="why_old_3_desc">اڪثر دراز ۾ پيل رقم ۽ لکيل حساب پاڻ ۾ نٿا ملن.</p>
             </div>
           </div>
 
-          <div class="why-connector">
-            <span></span>
-          </div>
+          <div class="why-connector"><span></span></div>
 
           <div class="why-new">
             <div class="why-solution-icon">
               <svg class="ico"><use href="#i-wallet"/></svg>
             </div>
             <div>
-              <span class="why-mobile-tag">DIGITAL KHATA</span>
-              <h4>Clear daily cash</h4>
-              <p>
-                Every rupee in and out, totalled for you at day end.
-              </p>
+              <span class="why-mobile-tag" data-i18n="why_digital">ڊجيٽل کاتو</span>
+              <h4 data-i18n="why_new_3_title">روزاني نقد رقم جو صاف حساب</h4>
+              <p data-i18n="why_new_3_desc">ايندڙ ۽ ويندڙ هر رپئي جو حساب، ڏينهن جي آخر ۾ ڪل رقم سان.</p>
             </div>
             <svg class="ico why-success"><use href="#i-check"/></svg>
           </div>
@@ -589,26 +597,22 @@
           <div class="why-old">
             <span class="why-point-number">04</span>
             <div>
-              <span class="why-mobile-tag">PAPER REGISTER</span>
-              <h4>Uncertain business profit</h4>
-              <p>Profit is a guess until someone adds up every page by hand.</p>
+              <span class="why-mobile-tag" data-i18n="why_paper">ڪاغذي رجسٽر</span>
+              <h4 data-i18n="why_old_4_title">ڪاروباري نفعي جي خبر نه هجڻ</h4>
+              <p data-i18n="why_old_4_desc">هر صفحي جو حساب پاڻ ڪرڻ کان سواءِ نفعي جي خبر نٿي پوي.</p>
             </div>
           </div>
 
-          <div class="why-connector">
-            <span></span>
-          </div>
+          <div class="why-connector"><span></span></div>
 
           <div class="why-new">
             <div class="why-solution-icon">
               <svg class="ico"><use href="#i-chart"/></svg>
             </div>
             <div>
-              <span class="why-mobile-tag">DIGITAL KHATA</span>
-              <h4>Profit visibility</h4>
-              <p>
-                See profit on every bill and every item you sell.
-              </p>
+              <span class="why-mobile-tag" data-i18n="why_digital">ڊجيٽل کاتو</span>
+              <h4 data-i18n="why_new_4_title">نفعي جي مڪمل ڄاڻ</h4>
+              <p data-i18n="why_new_4_desc">هر بل ۽ وڪرو ٿيل شيءِ تي پنهنجو نفعو ڏسو.</p>
             </div>
             <svg class="ico why-success"><use href="#i-check"/></svg>
           </div>
@@ -620,26 +624,22 @@
           <div class="why-old">
             <span class="why-point-number">05</span>
             <div>
-              <span class="why-mobile-tag">PAPER REGISTER</span>
-              <h4>Unexpected stock shortages</h4>
-              <p>You find out an item is finished when a customer asks for it.</p>
+              <span class="why-mobile-tag" data-i18n="why_paper">ڪاغذي رجسٽر</span>
+              <h4 data-i18n="why_old_5_title">اسٽاڪ اوچتو ختم ٿي وڃڻ</h4>
+              <p data-i18n="why_old_5_desc">خبر تڏهن پوي ٿي جڏهن گراهڪ شيءِ گهرندو آهي.</p>
             </div>
           </div>
 
-          <div class="why-connector">
-            <span></span>
-          </div>
+          <div class="why-connector"><span></span></div>
 
           <div class="why-new">
             <div class="why-solution-icon">
               <svg class="ico"><use href="#i-box"/></svg>
             </div>
             <div>
-              <span class="why-mobile-tag">DIGITAL KHATA</span>
-              <h4>Live stock</h4>
-              <p>
-                Stock drops with each sale, and low-stock alerts warn you early.
-              </p>
+              <span class="why-mobile-tag" data-i18n="why_digital">ڊجيٽل کاتو</span>
+              <h4 data-i18n="why_new_5_title">اسٽاڪ جي تازي صورتحال</h4>
+              <p data-i18n="why_new_5_desc">هر وڪري سان اسٽاڪ گهٽجي ٿو ۽ گهٽ اسٽاڪ جون اڳواٽ اطلاعون ملن ٿيون.</p>
             </div>
             <svg class="ico why-success"><use href="#i-check"/></svg>
           </div>
@@ -651,26 +651,22 @@
           <div class="why-old">
             <span class="why-point-number">06</span>
             <div>
-              <span class="why-mobile-tag">PAPER REGISTER</span>
-              <h4>Limited staff accountability</h4>
-              <p>Anyone can change a page, and nothing shows who did it.</p>
+              <span class="why-mobile-tag" data-i18n="why_paper">ڪاغذي رجسٽر</span>
+              <h4 data-i18n="why_old_6_title">ملازمن جي ڪم جو صحيح رڪارڊ نه هجڻ</h4>
+              <p data-i18n="why_old_6_desc">ڪو به صفحو تبديل ڪري سگهي ٿو ۽ خبر نٿي پوي ته تبديلي ڪنهن ڪئي.</p>
             </div>
           </div>
 
-          <div class="why-connector">
-            <span></span>
-          </div>
+          <div class="why-connector"><span></span></div>
 
           <div class="why-new">
             <div class="why-solution-icon">
               <svg class="ico"><use href="#i-lock"/></svg>
             </div>
             <div>
-              <span class="why-mobile-tag">DIGITAL KHATA</span>
-              <h4>Controlled access</h4>
-              <p>
-                Set what each person can see, and review every change.
-              </p>
+              <span class="why-mobile-tag" data-i18n="why_digital">ڊجيٽل کاتو</span>
+              <h4 data-i18n="why_new_6_title">محدود ۽ محفوظ رسائي</h4>
+              <p data-i18n="why_new_6_desc">هر ملازم لاءِ رسائي مقرر ڪريو ۽ هر تبديلي جو جائزو وٺو.</p>
             </div>
             <svg class="ico why-success"><use href="#i-check"/></svg>
           </div>
@@ -688,14 +684,14 @@
           </div>
 
           <div>
-            <span>THE DIGITAL KHATA ADVANTAGE</span>
-            <h3>One clear system.</h3>
-            <p>Udhaar, bills, stock and cash stay connected, so one entry keeps everything right.</p>
+            <span data-i18n="why_footer_label">ڊجيٽل کاتي جا فائدا</span>
+            <h3 data-i18n="why_footer_title">هڪ صاف ۽ آسان نظام.</h3>
+            <p data-i18n="why_footer_desc">اوڌر، بل، اسٽاڪ ۽ نقد رقم جو حساب پاڻ ۾ ڳنڍيل رهي ٿو، جيئن هڪ اندراج سان سڀ حساب درست رهن.</p>
           </div>
         </div>
 
         <a href="#features" class="why-footer-link">
-          Explore features
+          <span data-i18n="why_footer_link">خاصيتون ڏسو</span>
           <svg class="ico"><use href="#i-arrow"/></svg>
         </a>
 
@@ -705,6 +701,7 @@
 
   </div>
 </section>
+
 
 
 

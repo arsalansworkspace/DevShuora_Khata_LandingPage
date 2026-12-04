@@ -95,6 +95,200 @@ iframe {
 }
 
 
+/* =========================================
+   LANGUAGE SWITCHER
+========================================= */
+
+.site-header .language-switcher {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  min-height: 38px;
+  padding: 0 9px;
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  background: #fff;
+  flex-shrink: 0;
+  transition: border-color 0.2s ease,
+              box-shadow 0.2s ease;
+}
+
+.site-header .language-switcher:focus-within {
+  border-color: var(--cyan);
+  box-shadow: 0 0 0 3px rgba(0, 166, 190, 0.10);
+}
+
+.site-header .language-icon {
+  width: 16px;
+  height: 16px;
+  color: var(--cyan);
+  flex-shrink: 0;
+}
+
+.site-header .language-select {
+  width: auto;
+  max-width: 78px;
+  padding: 5px 15px 5px 0;
+  border: 0;
+  outline: none;
+  background: transparent;
+  color: var(--navy);
+  font-family: inherit;
+  font-size: 12px;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+/* Mobile */
+@media (max-width: 760px) {
+  .site-header .language-switcher {
+    min-height: 38px;
+    padding: 0 7px;
+    gap: 4px;
+  }
+
+  .site-header .language-select {
+    max-width: 65px;
+    font-size: 11px;
+  }
+}
+
+@media (max-width: 420px) {
+  .site-header .language-switcher {
+    min-height: 36px;
+  }
+
+  .site-header .language-icon {
+    width: 14px;
+    height: 14px;
+  }
+
+  .site-header .language-select {
+    max-width: 58px;
+    font-size: 10px;
+  }
+}
+
+/* =========================================
+   MULTILINGUAL HERO SUPPORT
+========================================= */
+
+/* RTL language support */
+html[dir="rtl"] .hero-premium-content {
+  direction: rtl;
+  text-align: right;
+}
+
+html[dir="rtl"] .hero-premium-eyebrow,
+html[dir="rtl"] .hero-premium-benefit {
+  direction: rtl;
+}
+
+html[dir="rtl"] .hero-premium-actions {
+  justify-content: flex-start;
+}
+
+html[dir="rtl"] .hero-premium-heading {
+  line-height: 1.65;
+}
+
+html[dir="rtl"] .hero-premium-description {
+  line-height: 1.9;
+}
+
+/* Keep English layout */
+html[dir="ltr"] .hero-premium-content {
+  direction: ltr;
+  text-align: left;
+}
+
+/* Arabic-script font support */
+html[lang="sd"],
+html[lang="ur"] {
+  font-family: "Noto Sans Arabic", "Noto Nastaliq Urdu", sans-serif;
+}
+
+html[lang="sd"] .hero-premium,
+html[lang="ur"] .hero-premium {
+  font-family: "Noto Sans Arabic", "Noto Nastaliq Urdu", sans-serif;
+}
+
+/* Mobile RTL alignment */
+@media (max-width: 760px) {
+  html[dir="rtl"] .hero-premium-content {
+    text-align: right;
+  }
+
+  html[dir="rtl"] .hero-premium-actions {
+    align-items: stretch;
+  }
+
+  html[dir="rtl"] .hero-premium-benefits {
+    justify-content: flex-start;
+    flex-wrap: wrap;
+  }
+}
+
+/* =========================================
+   TRUST + WHY SECTION RTL SUPPORT
+========================================= */
+
+html[dir="rtl"] .why-premium {
+  direction: rtl;
+}
+
+html[dir="rtl"] .why-intro {
+  text-align: right;
+}
+
+html[dir="rtl"] .why-eyebrow {
+  direction: rtl;
+}
+
+html[dir="rtl"] .why-columns,
+html[dir="rtl"] .why-point,
+html[dir="rtl"] .why-footer-content {
+  direction: rtl;
+}
+
+/* Keep comparison columns in their original positions */
+html[dir="rtl"] .why-old,
+html[dir="rtl"] .why-new {
+  direction: rtl;
+  text-align: right;
+}
+
+html[dir="rtl"] .why-footer {
+  direction: rtl;
+}
+
+html[dir="rtl"] .why-footer-link {
+  direction: rtl;
+}
+
+/* Trust strip */
+html[dir="rtl"] .trust-item {
+  direction: rtl;
+  text-align: right;
+}
+
+html[dir="rtl"] .trust-text {
+  text-align: right;
+}
+
+/* English */
+html[dir="ltr"] .why-premium,
+html[dir="ltr"] .trust {
+  direction: ltr;
+}
+
+html[dir="ltr"] .why-intro,
+html[dir="ltr"] .why-old,
+html[dir="ltr"] .why-new {
+  text-align: left;
+}
+
 
 
 /* =========================================
