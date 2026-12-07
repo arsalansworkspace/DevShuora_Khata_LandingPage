@@ -290,6 +290,69 @@ html[dir="ltr"] .why-new {
 }
 
 
+/* =========================================
+   FEATURES SECTION — RTL SUPPORT
+========================================= */
+
+html[dir="rtl"] .features-premium {
+  direction: rtl;
+}
+
+html[dir="rtl"] .features-intro,
+html[dir="rtl"] .feature-category-title > div,
+html[dir="rtl"] .feature-showcase-card,
+html[dir="rtl"] .features-closing-content > div {
+  text-align: right;
+}
+
+html[dir="rtl"] .features-eyebrow,
+html[dir="rtl"] .features-intro-points,
+html[dir="rtl"] .feature-category-title,
+html[dir="rtl"] .feature-card-top,
+html[dir="rtl"] .features-closing-content,
+html[dir="rtl"] .features-closing-link {
+  direction: rtl;
+}
+
+html[dir="rtl"] .feature-card-tag {
+  text-align: right;
+}
+
+html[dir="rtl"] .feature-count {
+  direction: rtl;
+}
+
+/* English layout */
+html[dir="ltr"] .features-premium {
+  direction: ltr;
+}
+
+html[dir="ltr"] .features-intro,
+html[dir="ltr"] .feature-showcase-card {
+  text-align: left;
+}
+
+/* Keep the feature grid responsive */
+.feature-showcase-grid {
+  min-width: 0;
+}
+
+.feature-showcase-card {
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+
+@media (max-width: 600px) {
+  .feature-showcase-card {
+    width: 100%;
+  }
+
+  .feature-category-heading {
+    flex-wrap: wrap;
+  }
+}
+
+
 
 /* =========================================
    RESPONSIVE PREMIUM NAVBAR
