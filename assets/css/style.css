@@ -7286,3 +7286,11 @@ html[dir="rtl"] .how-premium .how-action {
     transition: none !important;
   }
 }
+
+
+.phone-number {
+    direction: ltr !important;
+    unicode-bidi: isolate !important;
+    display: inline-block;
+    text-align: left;
+}
