@@ -353,6 +353,26 @@ html[dir="ltr"] .feature-showcase-card {
 }
 
 
+/* HOW IT WORKS — RTL SUPPORT */
+html[dir="rtl"] .how-premium .how-heading,
+html[dir="rtl"] .how-premium .how-step-content,
+html[dir="rtl"] .how-premium .how-showcase-bottom > div:last-child {
+  text-align: right;
+}
+
+html[dir="rtl"] .how-premium .how-step-note {
+  flex-direction: row;
+}
+
+html[dir="rtl"] .how-premium .how-showcase-top {
+  direction: rtl;
+}
+
+html[dir="rtl"] .how-premium .how-action {
+  align-items: flex-start;
+}
+
+
 
 /* =========================================
    RESPONSIVE PREMIUM NAVBAR
